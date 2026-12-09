@@ -45,7 +45,16 @@ const Home = () => {
 
           <div className="space-y-4 text-base md:text-lg text-gray-300 mb-8">
             <p>
-              <span className="text-blue-400 font-semibold">Software Engineer</span> with 2 years of experience at Terracos Technologies (Product Startup), building commercial B2B SaaS platforms (HRMS & Payroll) and industrial IoT systems for client organizations.
+              <span className="text-blue-400 font-semibold">Software Engineer</span> with 2 years of experience at{" "}
+              <a
+                href="https://terracos.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white underline decoration-blue-400/50 hover:text-blue-400 transition-colors"
+              >
+                Terracos Technologies
+              </a>{" "}
+              (Product Startup), building commercial B2B SaaS platforms (HRMS & Payroll) and industrial IoT systems for client organizations.
             </p>
             <p>
               Specializing in <span className="text-purple-400 font-medium">full-stack development</span>—building scalable web applications, integrating IoT devices, and designing complex backend systems for enterprise clients.

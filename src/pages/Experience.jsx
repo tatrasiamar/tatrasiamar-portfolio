@@ -7,8 +7,9 @@ const Experience = () => {
         {
             title: "Software Engineer – SE-1",
             company: "Terracos Technologies Pvt Ltd",
+            companyUrl: "https://terracos.in/",
             location: "Hyderabad",
-            period: "Feb 2025 – Present",
+            period: "Feb 2025 – Oct 2026",
             type: "Full-time",
             responsibilities: [
                 "Engineered full-stack commercial B2B SaaS platforms (HRMS, Payroll, Industrial IoT BMS) with React, TypeScript, Spring Boot, and PostgreSQL for 1,000+ active users across client companies",
@@ -24,6 +25,7 @@ const Experience = () => {
         {
             title: "Software Engineer Intern",
             company: "Terracos Technologies Pvt Ltd",
+            companyUrl: "https://terracos.in/",
             location: "Hyderabad",
             period: "Nov 2024 – Jan 2025",
             type: "Internship",
@@ -39,18 +41,23 @@ const Experience = () => {
     const achievements = [
         {
             title: "Delivered Enterprise Web Apps",
-            description: "Successfully built and launched full-stack platforms for HRMS, BMS, and IoT.",
+            description: "Successfully built and launched commercial full-stack platforms for HRMS, BMS, and Industrial IoT.",
             icon: "🚀"
         },
         {
-            title: "Saved ₹3–4L/yr in SaaS Licensing",
-            description: "Engineered commercial B2B SaaS HRMS and payroll engine with 100% computational accuracy, deployed for client organizations.",
-            icon: "💰"
+            title: "Commercial B2B SaaS Payroll & HRMS",
+            description: "Engineered a multi-tenant HRMS and payroll engine with 100% calculation accuracy, serving 1,000+ active users across client companies.",
+            icon: "💼"
         },
         {
             title: "Improved Website Performance",
             description: "Used custom SEO strategies and SSG pre-rendering to make web pages load 40% faster.",
             icon: "⚡"
+        },
+        {
+            title: "Cut IoT Data Latency by 50%",
+            description: "Implemented asynchronous MQTT ingestion for 10+ industrial sensors and automated Quartz jobs for reliable real-time telemetry.",
+            icon: "📡"
         }
     ];
 
@@ -95,7 +102,23 @@ const Experience = () => {
                                     <h3 className="text-2xl font-bold mb-2 bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
                                         {exp.title}
                                     </h3>
-                                    <p className="text-xl text-gray-300 mb-1">{exp.company}</p>
+                                    <p className="text-xl text-gray-300 mb-1">
+                                        {exp.companyUrl ? (
+                                            <a
+                                                href={exp.companyUrl}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="inline-flex items-center gap-1.5 hover:text-blue-400 hover:underline transition-colors"
+                                            >
+                                                <span>{exp.company}</span>
+                                                <svg className="w-4 h-4 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                                </svg>
+                                            </a>
+                                        ) : (
+                                            exp.company
+                                        )}
+                                    </p>
                                     <p className="text-gray-400">{exp.location}</p>
                                 </div>
                                 <div className="text-left md:text-right">
