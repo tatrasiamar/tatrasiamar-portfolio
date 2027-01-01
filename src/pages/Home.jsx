@@ -45,7 +45,16 @@ const Home = () => {
 
           <div className="space-y-4 text-base md:text-lg text-gray-300 mb-8">
             <p>
-              <span className="text-blue-400 font-semibold">Software Engineer</span> with 2 years of experience at{" "}
+              <span className="text-blue-400 font-semibold">Full Stack Developer</span> with 2+ years of experience—currently at{" "}
+              <a
+                href="https://madavium.com/en/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white underline decoration-blue-400/50 hover:text-blue-400 transition-colors"
+              >
+                Madavium Private Limited
+              </a>{" "}
+              and previously at{" "}
               <a
                 href="https://terracos.in/"
                 target="_blank"
@@ -53,28 +62,12 @@ const Home = () => {
                 className="text-white underline decoration-blue-400/50 hover:text-blue-400 transition-colors"
               >
                 Terracos Technologies
-              </a>{" "}
-              (Product Startup), building commercial B2B SaaS platforms (HRMS & Payroll) and industrial IoT systems for client organizations.
+              </a>
+              —building commercial B2B SaaS platforms, multi-tenant web applications, and industrial IoT systems.
             </p>
             <p>
-              Specializing in <span className="text-purple-400 font-medium">full-stack development</span>—building scalable web applications, integrating IoT devices, and designing complex backend systems for enterprise clients.
+              Specializing in <span className="text-purple-400 font-medium">full-stack development</span>—building scalable React &amp; TypeScript interfaces, integrating IoT devices, and designing reliable Java Spring Boot &amp; PostgreSQL backend systems.
             </p>
-          </div>
-
-          {/* Recent Highlights / Quick Stats */}
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mb-10">
-            <div className="bg-white/5 border border-white/10 p-4 rounded-xl backdrop-blur-sm hover:border-blue-500/50 transition-colors group">
-              <p className="text-2xl font-bold text-blue-400 group-hover:scale-110 transition-transform">2 Years</p>
-              <p className="text-xs text-gray-400 uppercase tracking-widest">Experience</p>
-            </div>
-            <div className="bg-white/5 border border-white/10 p-4 rounded-xl backdrop-blur-sm hover:border-purple-500/50 transition-colors group">
-              <p className="text-2xl font-bold text-purple-400 group-hover:scale-110 transition-transform">1,000+</p>
-              <p className="text-xs text-gray-400 uppercase tracking-widest">Active Users</p>
-            </div>
-            <div className="bg-white/5 border border-white/10 p-4 rounded-xl backdrop-blur-sm hover:border-pink-500/50 transition-colors group hidden md:block">
-              <p className="text-xl font-bold text-pink-400 group-hover:scale-110 transition-transform mt-1 mb-1">React & Next.js</p>
-              <p className="text-xs text-gray-400 uppercase tracking-widest">Java · Spring Boot</p>
-            </div>
           </div>
 
           {/* Action Buttons */}

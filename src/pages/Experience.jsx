@@ -5,6 +5,20 @@ const Experience = () => {
 
     const experiences = [
         {
+            title: "Full Stack Developer",
+            company: "Madavium Private Limited",
+            companyUrl: "https://madavium.com/en/",
+            location: "Hyderabad (Remote)",
+            period: "Dec 2026 – Present",
+            type: "Full-time",
+            responsibilities: [
+                "Engineering production multi-tenant B2B SaaS web applications using React 19, TypeScript, Tailwind CSS, and shadcn/ui for European clients",
+                "Building type-safe server-state and form workflows with TanStack Query, React Hook Form, and lazy-loaded React Router architectures",
+                "Integrating RESTful FastAPI backend services and Keycloak OIDC authentication while maintaining automated Vitest unit and Playwright E2E test suites"
+            ],
+            color: "blue"
+        },
+        {
             title: "Software Engineer – SE-1",
             company: "Terracos Technologies Pvt Ltd",
             companyUrl: "https://terracos.in/",
