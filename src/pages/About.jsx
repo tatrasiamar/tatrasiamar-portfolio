@@ -18,10 +18,10 @@ const About = () => {
         </h2>
 
           <p className="mb-6 leading-relaxed text-lg text-gray-300 text-center max-w-4xl mx-auto">
-            <span className="text-blue-400 font-medium">Full-Stack Software Engineer</span> with 2 years of hands-on experience at an early-stage product startup (Terracos Technologies), specializing in building <span className="text-cyan-400 font-medium">commercial multi-tenant B2B SaaS platforms</span> (HRMS & Payroll), real-time IoT architectures, and robust backend systems. My expertise covers <span className="text-cyan-400">Java Spring Boot</span>, <span className="text-cyan-400">React & Next.js</span>, and <span className="text-cyan-400">distributed IoT telemetry</span>.
+            I&apos;m a <span className="text-blue-400 font-medium">Full Stack Developer</span> with 2+ years of hands-on experience, currently working at <span className="text-white font-medium">Madavium Private Limited</span> and previously at Terracos Technologies. I specialize in building <span className="text-cyan-400 font-medium">commercial multi-tenant B2B SaaS platforms</span> (HRMS, Payroll &amp; Enterprise Web Apps), real-time IoT architectures, and robust backend systems using <span className="text-cyan-400">React, TypeScript &amp; Next.js</span>, <span className="text-cyan-400">Java Spring Boot</span>, and <span className="text-cyan-400">PostgreSQL</span>.
           </p>
           <p className="leading-relaxed text-lg text-gray-300 text-center max-w-4xl mx-auto mb-16">
-            I take extreme ownership of <span className="text-purple-400 font-medium">the entire product lifecycle</span>—from designing intuitive user interfaces to architecting secure multi-tenant database schemas and automated background schedulers. My systems have saved ₹3–4 Lakhs in software licensing costs while supporting 1,000+ active enterprise users across client organizations.
+            I take extreme ownership of <span className="text-purple-400 font-medium">the entire product lifecycle</span>—from designing intuitive user interfaces to architecting secure multi-tenant database schemas and automated background schedulers. My systems deliver 100% calculation accuracy across multi-tenant payroll workflows while supporting 1,000+ active enterprise users across client organizations.
           </p>
 
         <div className="mb-12">
